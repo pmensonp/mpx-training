@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Roll Dodge — Your MPX Lessons</title>
+<link rel="icon" href="/logo.png">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/store.css">
+</head>
+<body>
+<header class="site-nav">
+<div class="nav-inner">
+<a href="/index.html" class="logo">MP<span>X</span></a>
+<nav class="nav-links">
+<a href="/index.html">HOME</a>
+<a href="/shop.html">SHOP</a>
+<a href="/training.html">TRAINING</a>
+<a href="/about.html">ABOUT</a>
+</nav>
+</div>
+</header>
+
+<section class="hero" style="padding:64px 32px 28px;">
+<div class="hero-content">
+<div class="eyebrow">YOU'RE IN · ROLL DODGE</div>
+<h1 style="font-size:38px;">Let's get to work.</h1>
+<p class="hero-body">Thanks for training with MPX. Your lesson is below, ready to watch on any device. <strong>Bookmark this page</strong> so you can come back anytime.</p>
+</div>
+</section>
+
+<section class="block" style="border-top:none;padding-top:0;">
+<div class="wrap">
+<div class="player-wrap">
+<div class="player-main">
+<div class="player-frame"><iframe id="player" src="https://www.youtube-nocookie.com/embed/N_DyIXradpM?rel=0&modestbranding=1&playsinline=1" title="Roll Dodge" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><div id="processing" class="processing" hidden><div><div class="eyebrow">ALMOST READY</div><p>This lesson is finishing processing and will appear right here shortly. Check back in a few hours, or email <a href="mailto:info@trainmpx.com">info@trainmpx.com</a> and we'll send it to you directly.</p></div></div></div>
+<h2 id="lesson-title" class="lesson-title">Roll Dodge</h2>
+<p id="lesson-desc" class="lesson-desc">Set it up, plant, roll and keep your stick protected the whole way through.</p>
+</div>
+
+</div>
+<div class="watch-help">
+<p><strong>Train tip:</strong> watch the lesson once all the way through, then put your phone on the fence and run the reps with it.</p>
+<p>Trouble watching? Email <a href="mailto:info@trainmpx.com">info@trainmpx.com</a> with the email you used at checkout and we'll sort it out. Please don't share this page. It's for your family only.</p>
+</div>
+</div>
+</section>
+
+<section class="block" style="border-top:none;padding-top:10px;">
+<div class="wrap">
+<div class="sub-banner">
+<div>
+<h3>Want every MPX lesson?</h3>
+<p>The Complete Library has all 5 dodging lessons, the Wall Ball Pack, Ground Ball Drills and Shooting Form for $249.</p>
+</div>
+<a href="/shop.html#library" class="btn btn-primary">SEE THE LIBRARY</a>
+</div>
+</div>
+</section>
+<footer>
+<div class="footer-inner">
+<div class="footer-brand">
+<a href="/index.html" class="logo">MP<span>X</span></a>
+<p>A lacrosse brand built on inclusion and the growth of the game — training, gear, and community, one initiative at a time.</p>
+</div>
+<div class="footer-cols">
+<div class="footer-col">
+<h4>Site</h4>
+<a href="/index.html">Home</a>
+<a href="/shop.html">Shop</a>
+<a href="/training.html">Training</a>
+<a href="/about.html">About</a>
+</div>
+<div class="footer-col">
+<h4>Connect</h4>
+<a href="https://instagram.com/mpxlacrossetraining" target="_blank" rel="noopener">Instagram</a>
+<a href="https://www.tiktok.com/@mpx.training" target="_blank" rel="noopener">TikTok</a>
+<a href="https://www.youtube.com/@MPXTraining" target="_blank" rel="noopener">YouTube</a>
+<a href="https://www.facebook.com/profile.php?id=61592862927500" target="_blank" rel="noopener">Facebook</a>
+</div>
+</div>
+</div>
+<div class="footer-bottom wrap">© 2026 MPX. All rights reserved.</div>
+</footer>
+<script>
+document.querySelectorAll('.lesson').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.lesson').forEach(function(x){x.classList.remove('on');});
+    b.classList.add('on');
+    var pl=document.getElementById('player'),pr=document.getElementById('processing');
+    if(b.dataset.yt){pl.hidden=false;pr.hidden=true;pl.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?rel=0&modestbranding=1&playsinline=1&autoplay=1';}
+    else{pl.hidden=true;pl.src='about:blank';pr.hidden=false;}
+    document.getElementById('lesson-title').textContent=b.dataset.title;
+    document.getElementById('lesson-desc').textContent=b.dataset.desc;
+    if(window.innerWidth<860) document.querySelector('.player-frame').scrollIntoView({behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
