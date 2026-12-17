@@ -1,10 +1,11 @@
 :root{
   --bg:#0B0C0E;
   --text:#F5F5F2;
-  --muted:#9a9a94;
+  --muted:#8A8E94;
   --accent:#C9FF3D;
-  --card:#15161a;
-  --border:rgba(245,245,242,0.1);
+  --space:#3A3D42;
+  --card:#1E2023;
+  --border:#2C2F33;
   --font: "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -483,3 +484,13 @@ button.btn-primary{
 @media (max-width:760px){.bundle-card{grid-template-columns:1fr;}.bundle-ladder{grid-template-columns:1fr;}}
 #digital-packs .product-grid{grid-template-columns:repeat(2,1fr);}
 @media (max-width:760px){#digital-packs .product-grid{grid-template-columns:1fr;}}
+
+/* SPACE GRAY (#178): matte alt color. Neon stays the accent. */
+.btn-secondary{background:var(--space);border-color:var(--space);}
+.btn-secondary:hover{background:#45494F;border-color:var(--muted);}
+.btn-ghost{background:var(--space);border-color:var(--space);}
+.btn-ghost:hover{background:#45494F;}
+section.block:nth-of-type(even):not([style*="padding-top:0"]){background:linear-gradient(180deg,#131416 0%,#16181A 100%);}
+footer{background:var(--card);border-top-color:var(--space);}
+.footer-bottom{border-top-color:var(--space);}
+.pill{border-color:var(--space);}
